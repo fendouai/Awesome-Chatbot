@@ -81,6 +81,12 @@ A chatbot based on seq2seq architecture done with tensorflow.
 https://github.com/inikdom/neural-chatbot
 
 
+### yoio
+
+A Brazilian open-source (MIT) rule-based chatbot for Android, with no AI or language models: AIML/RiveScript-style rules, a Markov engine, conversation memory and internal search, answering in Portuguese.
+
+https://github.com/bitchballout/yoio-bot
+
 ## Chinese_Chatbot
 
 ### Seq2Seq_Chatbot_QA
