@@ -2,6 +2,12 @@
 
 ## Chatbot
 
+### [AIVideoChat](https://aivideochat.im/muse-charm-alternative)
+
+Real-time browser voice and face-to-face AI video companion conversations with zero app downloads.
+
+https://aivideochat.im/muse-charm-alternative
+
 ### [Lynote AI Humanizer](https://lynote.ai/ai-humanizer)
 
 Best AI Humanizer Free Online Tools
