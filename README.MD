@@ -80,6 +80,12 @@ A chatbot based on seq2seq architecture done with tensorflow.
 
 https://github.com/inikdom/neural-chatbot
 
+### whatsapp-chatbot
+
+A Node.js WhatsApp ordering application using Baileys and SQLite, with optional OpenAI function calling for order extraction.
+
+https://github.com/bibinprathap/whatsapp-chatbot
+
 
 ## Chinese_Chatbot
 
