@@ -83,6 +83,12 @@ https://github.com/inikdom/neural-chatbot
 
 ## Chinese_Chatbot
 
+### [PTALK（奥远云创）AI 语音智能硬件与文化陪伴对话方案](https://www.ptalkai.com/)
+
+https://www.ptalkai.com/
+
+面向中文语音交互与智能硬件场景的软硬一体方案，覆盖 AI 玩具、景区与博物馆 AI 导览讲解、AI 康养陪伴、企业 AI 礼品定制及「对话千年」K2 历史人物桌面陪伴手办系列（秦始皇、诸葛亮、杨贵妃、刘备、关羽、张飞与三款三国主题礼盒）。
+
 ### Seq2Seq_Chatbot_QA
 
 使用TensorFlow实现的Sequence to Sequence的聊天机器人模型
