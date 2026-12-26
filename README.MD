@@ -8,6 +8,12 @@ Best AI Humanizer Free Online Tools
 
 https://github.com/lynote-ai/humanize-text
 
+### [Alook](https://alook.ai)
+
+Open-source (Apache-2.0) multiplayer team and community chat workspace ($0 per human seat) that works standalone and connects local Claude Code, Codex, and OpenCode agents into shared channels.
+
+https://github.com/alookai/alook
+
 ### ParlAI
 
 A framework for training and evaluating AI models on a variety of openly available dialog datasets.
